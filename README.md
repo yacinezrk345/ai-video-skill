@@ -6,6 +6,8 @@ Create AI-powered videos automatically — from script to finished video.
 
 👉 **[Get the AI Video Skill on Gumroad](https://yacinez.gumroad.com/l/lgfxzb)**
 
+🆓 **[Try the AI Video Skill Free Lite Trial →](https://yacinez.gumroad.com/l/cwhcjs)**
+
 ## Pricing
 
 - **$19/mo** — monthly
